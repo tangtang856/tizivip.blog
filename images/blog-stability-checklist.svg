@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="机场稳定性与选型检查清单示意图">
+  <rect width="1200" height="675" fill="#f1f5f9"/>
+  <text x="72" y="88" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">梯子推荐选型与稳定性自查清单</text>
+  <text x="72" y="128" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20">在续费长周期套餐前，建议按下列 6 项逐一核对</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="72" y="176" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="100" y="209" width="44" height="44" rx="10" fill="#e6f4f2"/><text x="122" y="240" text-anchor="middle" fill="#0f766e" font-size="24" font-weight="800">✓</text>
+    <text x="166" y="224" fill="#0f172a" font-size="21" font-weight="700">1. 支持月付或低门槛试错</text>
+    <text x="166" y="256" fill="#64748b" font-size="16">先用 1 个月验证本地宽带兼容性</text>
+
+    <rect x="623" y="176" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="651" y="209" width="44" height="44" rx="10" fill="#e6f4f2"/><text x="673" y="240" text-anchor="middle" fill="#0f766e" font-size="24" font-weight="800">✓</text>
+    <text x="717" y="224" fill="#0f172a" font-size="21" font-weight="700">2. 节点地区与倍率透明</text>
+    <text x="717" y="256" fill="#64748b" font-size="16">明确区分 1x 常用节点与高倍率专线</text>
+
+    <rect x="72" y="312" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="100" y="345" width="44" height="44" rx="10" fill="#eff6ff"/><text x="122" y="376" text-anchor="middle" fill="#1d4ed8" font-size="24" font-weight="800">✓</text>
+    <text x="166" y="360" fill="#0f172a" font-size="21" font-weight="700">3. 晚高峰实际体验可用</text>
+    <text x="166" y="392" fill="#64748b" font-size="16">关注 20:00–23:00 的掉线与缓冲情况</text>
+
+    <rect x="623" y="312" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="651" y="345" width="44" height="44" rx="10" fill="#eff6ff"/><text x="673" y="376" text-anchor="middle" fill="#1d4ed8" font-size="24" font-weight="800">✓</text>
+    <text x="717" y="360" fill="#0f172a" font-size="21" font-weight="700">4. 客户端生态兼容度高</text>
+    <text x="717" y="392" fill="#64748b" font-size="16">支持常见规则订阅格式与快速更新</text>
+
+    <rect x="72" y="448" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="100" y="481" width="44" height="44" rx="10" fill="#fffbeb"/><text x="122" y="512" text-anchor="middle" fill="#b45309" font-size="24" font-weight="800">✓</text>
+    <text x="166" y="496" fill="#0f172a" font-size="21" font-weight="700">5. 公告与售后渠道清晰</text>
+    <text x="166" y="528" fill="#64748b" font-size="16">维护和节点变动能够及时同步说明</text>
+
+    <rect x="623" y="448" width="505" height="110" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+    <rect x="651" y="481" width="44" height="44" rx="10" fill="#fffbeb"/><text x="673" y="512" text-anchor="middle" fill="#b45309" font-size="24" font-weight="800">✓</text>
+    <text x="717" y="496" fill="#0f172a" font-size="21" font-weight="700">6. 留有备用订阅思路</text>
+    <text x="717" y="528" fill="#64748b" font-size="16">主力 + 按量备用避免单点中断</text>
+  </g>
+  <text x="72" y="628" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18">tizivip.blog · 博客文章配图 · 面向普通读者的理性筛选参考</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t desc">
+  <title id="t">TiziVIP 机场节点与梯子推荐指南</title>
+  <desc id="desc">tizivip.blog 默认分享封面图，涵盖机场推荐、排行、测评、知识库与使用教程。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity="0.14" stroke="#99f6e4" stroke-width="2" fill="none">
+    <circle cx="980" cy="180" r="140"/>
+    <circle cx="980" cy="180" r="210"/>
+    <circle cx="980" cy="180" r="280"/>
+    <path d="M840 180 L980 180 L1080 310"/>
+    <path d="M980 180 L880 380"/>
+    <circle cx="980" cy="180" r="10" fill="#5eead4"/>
+    <circle cx="1080" cy="310" r="8" fill="#5eead4"/>
+    <circle cx="880" cy="380" r="8" fill="#5eead4"/>
+  </g>
+  <rect x="76" y="76" width="180" height="44" rx="22" fill="#115e59" stroke="#5eead4" stroke-opacity="0.5"/>
+  <text x="166" y="105" text-anchor="middle" fill="#ccfbf1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600">tizivip.blog</text>
+  <text x="76" y="255" fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="68" font-weight="800">TiziVIP 机场指南</text>
+  <text x="76" y="332" fill="#99f6e4" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="600">面向普通读者的梯子推荐与节点知识库</text>
+  <text x="76" y="405" fill="#cbd5e1" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24">机场推荐 · 排行对比 · 体验测评 · 协议基础 · 客户端教程</text>
+  <rect x="76" y="485" width="210" height="54" rx="10" fill="#14b8a6"/>
+  <text x="181" y="520" text-anchor="middle" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="700">结构化 · 易核对</text>
+  <rect x="306" y="485" width="210" height="54" rx="10" fill="rgba(255,255,255,0.12)" stroke="#99f6e4" stroke-opacity="0.4"/>
+  <text x="411" y="520" text-anchor="middle" fill="#f0fdfa" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600">持续更新维护</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t desc">
+  <title id="t">机场节点连接与筛选路径示意图</title>
+  <desc id="desc">展示本地设备通过客户端、订阅节点与目标地区连接的简化结构。</desc>
+  <rect width="800" height="500" fill="#eef7f6"/>
+  <g stroke="#cde4e1" stroke-width="1">
+    <path d="M0 100h800M0 200h800M0 300h800M0 400h800"/>
+    <path d="M160 0v500M320 0v500M480 0v500M640 0v500"/>
+  </g>
+  <text x="44" y="58" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">梯子推荐选型框架（示意图）</text>
+  <text x="44" y="88" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="15">设备客户端 → 订阅规则 → 线路节点 → 常用地区服务</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="150" width="160" height="190" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="44" y="150" width="160" height="36" rx="14" fill="#0f766e"/>
+  <text x="124" y="174" text-anchor="middle" fill="#fff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">1. 本地设备</text>
+  <text x="124" y="220" text-anchor="middle" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="600">多平台客户端</text>
+  <text x="124" y="252" text-anchor="middle" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13">Windows / macOS</text>
+  <text x="124" y="274" text-anchor="middle" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13">iOS / Android</text>
+  <rect x="74" y="295" width="100" height="26" rx="13" fill="#e6f4f2"/>
+  <text x="124" y="313" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12" font-weight="600">规则分流</text>
+
+  <!-- Arrow 1 -->
+  <path d="M214 245h38" stroke="#0f766e" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="252,238 266,245 252,252" fill="#0f766e"/>
+
+  <!-- Step 2 -->
+  <rect x="276" y="130" width="210" height="230" rx="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+  <rect x="276" y="130" width="210" height="36" rx="14" fill="#1d4ed8"/>
+  <text x="381" y="154" text-anchor="middle" fill="#fff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">2. 机场节点池</text>
+  <rect x="298" y="186" width="166" height="36" rx="8" fill="#eff6ff"/>
+  <text x="381" y="209" text-anchor="middle" fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600">IEPL / 专线（低抖动）</text>
+  <rect x="298" y="234" width="166" height="36" rx="8" fill="#ecfdf5"/>
+  <text x="381" y="257" text-anchor="middle" fill="#065f46" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600">公网中转（高性价比）</text>
+  <rect x="298" y="282" width="166" height="36" rx="8" fill="#fffbeb"/>
+  <text x="381" y="305" text-anchor="middle" fill="#92400e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600">按量备用（应急灾备）</text>
+  <text x="381" y="344" text-anchor="middle" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">关注倍率、延迟与稳定性</text>
+
+  <!-- Arrow 2 -->
+  <path d="M496 245h38" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="534,238 548,245 534,252" fill="#1d4ed8"/>
+
+  <!-- Step 3 -->
+  <rect x="558" y="150" width="198" height="190" rx="14" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <rect x="558" y="150" width="198" height="36" rx="14" fill="#0f172a"/>
+  <text x="657" y="174" text-anchor="middle" fill="#fff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">3. 常用目标地区</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" fill="#0f172a">
+    <rect x="578" y="204" width="72" height="32" rx="8" fill="#f1f5f9"/>
+    <text x="614" y="225" text-anchor="middle">香港</text>
+    <rect x="664" y="204" width="72" height="32" rx="8" fill="#f1f5f9"/>
+    <text x="700" y="225" text-anchor="middle">日本</text>
+    <rect x="578" y="248" width="72" height="32" rx="8" fill="#f1f5f9"/>
+    <text x="614" y="269" text-anchor="middle">新加坡</text>
+    <rect x="664" y="248" width="72" height="32" rx="8" fill="#f1f5f9"/>
+    <text x="700" y="269" text-anchor="middle">台湾</text>
+    <rect x="578" y="292" width="158" height="32" rx="8" fill="#e6f4f2"/>
+    <text x="657" y="313" text-anchor="middle" fill="#0f766e">美国 / 欧洲节点</text>
+  </g>
+
+  <!-- Bottom note -->
+  <rect x="44" y="395" width="712" height="62" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="68" y="423" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="700">核心原则：先明确预算与场景 → 优先月付小额试错 → 留好备用订阅与更新时间记录</text>
+  <text x="68" y="445" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="12">tizivip.blog 整理 · 此图为结构说明示意图，正式发布可按需替换为实测拓扑图</text>
+</svg>

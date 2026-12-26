@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="使用教程栏目插图">
+  <rect width="640" height="360" fill="#ecfdf5"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif">
+    <rect x="64" y="64" width="144" height="206" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <circle cx="136" cy="118" r="24" fill="#047857"/>
+    <text x="136" y="125" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">1</text>
+    <text x="136" y="176" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">安装客户端</text>
+    <text x="136" y="206" text-anchor="middle" fill="#64748b" font-size="13">桌面与移动端</text>
+    <text x="136" y="226" text-anchor="middle" fill="#64748b" font-size="13">按系统选择版本</text>
+
+    <path d="M214 166h22" stroke="#047857" stroke-width="3"/>
+    <polygon points="236,160 248,166 236,172" fill="#047857"/>
+
+    <rect x="248" y="64" width="144" height="206" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <circle cx="320" cy="118" r="24" fill="#047857"/>
+    <text x="320" y="125" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">2</text>
+    <text x="320" y="176" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">导入订阅</text>
+    <text x="320" y="206" text-anchor="middle" fill="#64748b" font-size="13">粘贴订阅地址</text>
+    <text x="320" y="226" text-anchor="middle" fill="#64748b" font-size="13">拉取节点与规则</text>
+
+    <path d="M398 166h22" stroke="#047857" stroke-width="3"/>
+    <polygon points="420,160 432,166 420,172" fill="#047857"/>
+
+    <rect x="432" y="64" width="144" height="206" rx="12" fill="#047857"/>
+    <circle cx="504" cy="118" r="24" fill="#6ee7b7"/>
+    <text x="504" y="125" text-anchor="middle" fill="#064e3b" font-size="20" font-weight="700">3</text>
+    <text x="504" y="176" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">验证与分流</text>
+    <text x="504" y="206" text-anchor="middle" fill="#d1fae5" font-size="13">开启规则模式</text>
+    <text x="504" y="226" text-anchor="middle" fill="#d1fae5" font-size="13">检查连接状态</text>
+  </g>
+  <text x="320" y="328" text-anchor="middle" fill="#064e3b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="700">使用教程 · 从零完成客户端配置</text>
+</svg>

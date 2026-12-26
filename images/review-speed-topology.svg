@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="机场节点测速维度与拓扑示意图">
+  <rect width="1200" height="675" fill="#f0fdfa"/>
+  <text x="72" y="88" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34" font-weight="800">机场测评采样框架与线路示意（模板图）</text>
+  <text x="72" y="128" fill="#475569" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="20">正式发布时可替换为实测截图，并标注运营商、宽带速率与采样时间。</text>
+  <rect x="72" y="175" width="330" height="390" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>
+  <text x="237" y="226" text-anchor="middle" fill="#0f766e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">白天与晚高峰采样</text>
+  <rect x="112" y="266" width="250" height="58" rx="10" fill="#e6f4f2"/>
+  <text x="237" y="302" text-anchor="middle" fill="#0c4f4a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600">10:00 — 日常基线</text>
+  <rect x="112" y="346" width="250" height="58" rx="10" fill="#fffbeb"/>
+  <text x="237" y="382" text-anchor="middle" fill="#92400e" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600">21:00 — 晚高峰压力</text>
+  <rect x="112" y="426" width="250" height="58" rx="10" fill="#eff6ff"/>
+  <text x="237" y="462" text-anchor="middle" fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600">多地区节点切换记录</text>
+
+  <rect x="435" y="175" width="693" height="390" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="480" y="226" fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="700">五大参考评估指标</text>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" fill="#334155">
+    <text x="480" y="286">连接稳定性（30%）</text><rect x="700" y="266" width="380" height="22" rx="11" fill="#e2e8f0"/><rect x="700" y="266" width="340" height="22" rx="11" fill="#0f766e"/>
+    <text x="480" y="344">速率与吞吐（25%）</text><rect x="700" y="324" width="380" height="22" rx="11" fill="#e2e8f0"/><rect x="700" y="324" width="318" height="22" rx="11" fill="#1d4ed8"/>
+    <text x="480" y="402">价格透明度（20%）</text><rect x="700" y="382" width="380" height="22" rx="11" fill="#e2e8f0"/><rect x="700" y="382" width="304" height="22" rx="11" fill="#0284c7"/>
+    <text x="480" y="460">文档与售后（15%）</text><rect x="700" y="440" width="380" height="22" rx="11" fill="#e2e8f0"/><rect x="700" y="440" width="290" height="22" rx="11" fill="#10b981"/>
+    <text x="480" y="518">兼容与覆盖（10%）</text><rect x="700" y="498" width="380" height="22" rx="11" fill="#e2e8f0"/><rect x="700" y="498" width="330" height="22" rx="11" fill="#6366f1"/>
+  </g>
+  <text x="72" y="628" fill="#64748b" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="18">tizivip.blog · 机场测评模板配图（不含真实跑分数据）</text>
+</svg>

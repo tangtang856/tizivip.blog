@@ -1,0 +1,6 @@
+# robots.txt for https://tizivip.blog
+User-agent: *
+Allow: /
+Disallow: /search/
+
+Sitemap: https://tizivip.blog/sitemap.xml

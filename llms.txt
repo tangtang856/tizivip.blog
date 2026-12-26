@@ -1,0 +1,13 @@
+# TiziVIP 机场指南 (tizivip.blog)
+
+- 15 家机场推荐与测评、99 篇博客文章、29 篇多端使用教程、4 篇核心知识词条。
+- 最近更新：2026-12-26
+
+## 核心入口
+- [首页](https://tizivip.blog/)
+- [机场推荐](https://tizivip.blog/recommendations/index.html)
+- [机场排行](https://tizivip.blog/rankings/index.html)
+- [机场测评](https://tizivip.blog/reviews/index.html)
+- [知识库](https://tizivip.blog/knowledge/index.html)
+- [使用教程（30篇）](https://tizivip.blog/tutorials/index.html)
+- [博客文章（100篇）](https://tizivip.blog/blog/index.html)
